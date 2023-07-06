@@ -1,6 +1,7 @@
 Blender Adddon to make file management a bit easier. The addon works with **File Browser** and the **3D Viewport** using right-click.
 WIP the idea is to extend the right-click menu add Edit Append Link Import and Export and so on.
 
+
 ***
 ### AniMix Hybrid Animation Addon. 
 AniMix is a hybrid animation add-on designed and in development to help improve the user experience of Blender.
